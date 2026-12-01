@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "user_profile": {
+    "name": "yushi",
+    "major": "产品设计",
+    "school": "山东工艺美术学院",
+    "target_career": "顶级计算设计师 / 宇宙可视化产品设计师 (AI+设计+工程交叉)",
+    "current_skill_level": {
+      "python": 1,
+      "3d_viz": 4,
+      "ai_agents": 5,
+      "design_tools": 4,
+      "english": 2
+    }
+  },
+  "skill_hierarchy": {
+    "critical_path": [
+      {"rank": 1, "skill": "python_engineering", "target_level": 3},
+      {"rank": 2, "skill": "mcp_protocol", "target_level": 4},
+      {"rank": 3, "skill": "design_research", "target_level": 4},
+      {"rank": 4, "skill": "blender_addon_dev", "target_level": 3}
+    ],
+    "secondary_path": [
+      {"rank": 1, "skill": "ielts_prep", "target_level": 5},
+      {"rank": 2, "skill": "quant_research", "target_level": 3},
+      {"rank": 3, "skill": "content_strategy", "target_level": 4}
+    ]
+  },
+  "revenue_targets": {
+    "month_1_2": 0,
+    "month_3": 500,
+    "month_6": 3000,
+    "month_12": 10000
+  }
+}
